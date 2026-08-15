@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý thiết bị</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="khung">
+    <h1>QUẢN LÝ THIẾT BỊ</h1>
+
+    <form id="formThietBi">
+        <label>Mã thiết bị:</label>
+        <input type="text" id="ma" required>
+
+        <label>Tên thiết bị:</label>
+        <input type="text" id="ten" required>
+
+        <label>Loại thiết bị:</label>
+        <select id="loai" required>
+            <option value="">-- Chọn loại --</option>
+            <option>Máy tính</option>
+            <option>Máy chiếu</option>
+            <option>Thiết bị mạng</option>
+            <option>Khác</option>
+        </select>
+
+        <label>Phòng thực hành:</label>
+        <input type="text" id="phong" required>
+
+        <label>Số lượng:</label>
+        <input type="number" id="soLuong" min="0" required>
+
+        <button type="submit">Thêm thiết bị</button>
+    </form>
+
+    <p id="thongBao"></p>
+
+    <h2>Danh sách thiết bị</h2>
+
+    <table>
+        <thead>
+        <tr>
+            <th>STT</th>
+            <th>Mã thiết bị</th>
+            <th>Tên thiết bị</th>
+            <th>Loại</th>
+            <th>Phòng</th>
+            <th>Số lượng</th>
+            <th>Trạng thái</th>
+        </tr>
+        </thead>
+
+        <tbody id="danhSach"></tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
